@@ -1,0 +1,227 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color:powderblue;
+    padding-left: 30px;
+    padding-bottom: 50px;
+    padding-right: 30px;
+    padding-top: 50px;
+}
+#box{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.box1{
+    height: 100%;
+    width: 70%; 
+    padding-left: 60px;
+    
+
+}
+.navbar{
+    height: 10%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.one{
+    width: 30%;
+}
+.one h1{
+    font-size: 35px;
+}
+.two{
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 50px;
+}
+.two h5{
+    font-size: 20px;
+    font-weight: 200;
+}
+.three{
+    margin-top: 70px;
+    height: 500px;
+    width: 650px;
+    
+}
+.three h1{
+    font-size: 60px;
+    font-weight: 300;
+    line-height: 60px;
+}
+
+.three p{
+    font-size: 25px;
+    margin-top: 30px;
+    font-weight: 100;
+}
+.ander{
+    margin-top: 30px;
+    /* height: 100px; */
+    width: 100%;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.ander button{
+    height: 50px ;
+    width: 150px;
+    font-size: 22px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    background-color: rgb(226, 154, 19);
+}
+.ander h2{
+    font-size: 20px;
+    font-weight: 100;
+}
+.Icon{
+    height: 100px;
+    width: 100%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.com{
+    display: flex;
+    align-items: center;
+}
+.com h4{
+    font-size: 30px;
+    font-weight: 100;
+}
+.com i{
+    font-size: 30px;
+}
+.box2{
+    height: 100%;
+    width: 30%;
+    background-color: rgb(1, 19, 1);
+}
+.nav{
+    height: 10%;
+    width: 100%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.nav h1{
+    font-size: 25px;
+    font-weight: 200;
+    color: white;
+}
+.nav button{
+    height: 50px;
+    width: 100px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+}
+.img{
+    height: 500px;
+    width: 500px;
+    
+    position: absolute;
+    right: 250px;
+    top: 20%;
+    border-radius: 15px;
+    overflow: hidden;
+    z-index: 2;
+    
+}
+.img img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.coder{
+    height: 60px;
+    width: 250px;
+    background-color: rgb(1, 19, 1);
+    position: absolute;
+    z-index: 3;
+    right:38%;
+    top: 20%;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+.coder h2{
+    font-size: 15px;
+    font-weight: 100;
+    padding-left: 90px;
+}
+.pic{
+    display: flex;
+    align-items: center;
+    position: relative;
+
+}
+.img2{
+    height: 30px;
+    width: 30px;
+    
+    border-radius: 50%;
+    position: absolute;
+    overflow: hidden;
+    
+}
+.img2 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.img3{
+    height: 30px;
+    width: 30px;
+    background-color: rgb(175, 17, 167);
+    border-radius: 50%;
+    position: absolute;
+    left: 10px;
+    overflow: hidden;
+
+}
+.img3 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.img4{
+    height: 30px;
+    width: 30px;
+    background-color: rgb(3, 36, 182);
+    border-radius: 50%;
+    position: absolute;
+    left: 25px;
+    overflow: hidden;
+}
+.img4 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
